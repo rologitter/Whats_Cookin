@@ -1,0 +1,112 @@
+🍳 Whats_Cookin
+A collaborative learning project and recipe‑sharing application — currently under active development.
+
+Update 04/29/2026:
+
+
+
+📌 Overview
+Whats_Cookin is a home‑grown application designed to help colleagues, friends, and family share their favorite recipes in a simple, engaging, and collaborative space. The goal is to create a platform where users can upload and browse recipes, complete with ingredients, step‑by‑step instructions, photos, and eventually short videos.
+
+This project is intentionally starting small and will evolve over time as part of a hands‑on journey to become more proficient in Java, backend development, and full‑stack application design. It is both a learning environment and a real application that will eventually be production‑ready.
+
+
+
+🎯 Purpose & Objectives
+Build a real, functioning application from the ground up
+
+Strengthen Java, Maven, and Spring Boot development skills
+
+Learn best practices in backend architecture, APIs, and database design
+
+Explore file handling for images and videos
+
+Practice clean code, version control, and documentation
+
+Create a fun, community‑driven platform for sharing recipes
+
+Grow the project iteratively, adding features as skills improve
+
+This is a collaborative effort, and contributions, ideas, and experimentation are encouraged. The project is as much about learning as it is about building something meaningful.
+
+
+
+🚧 Current Status
+Whats_Cookin is in early development.
+The initial focus includes:
+
+Setting up the project structure
+
+Creating core backend components
+
+Designing the recipe model
+
+Implementing basic CRUD functionality
+
+Preparing for image and video upload support
+
+As the project matures, additional features such as user accounts, search functionality, categories, and cloud deployment will be added.
+
+
+
+🛠️ Recommended Technology Stack
+Java 25
+
+Maven
+
+Spring Boot (Web, JPA, Validation)
+
+H2 Database (development)
+
+PostgreSQL (production)
+
+React or Thymeleaf (future UI)
+
+AWS S3 or Azure Blob Storage (future media storage)
+
+
+
+📁 Project Structure (Planned)
+Code
+src/main/java/com/whatscookin
+│
+├── controller
+├── service
+├── repository
+├── model
+├── dto
+├── mapper
+├── config
+└── exception
+This structure keeps the code clean, scalable, and easy to maintain as the application grows.
+
+
+
+🤝 Collaboration & Learning
+This project is built with the spirit of learning, curiosity, and continuous improvement. Mistakes are expected, experimentation is encouraged, and every contribution helps the team grow stronger as developers.
+
+If you’re joining this project, welcome — your ideas and creativity are valued.
+
+
+
+📌 Future Enhancements
+User authentication (JWT)
+
+Recipe categories and tags
+
+Search and filtering
+
+Video upload and streaming
+
+Comments and ratings
+
+Mobile‑friendly UI
+
+Deployment to cloud platforms
+
+
+
+
+
+📄 License
+To be determined as the project evolves.

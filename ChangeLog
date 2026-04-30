@@ -1,0 +1,22 @@
+Changelog
+[0.1.0] – 2026‑04‑29
+
+>>Added
+Initialized the Whats_Cookin Maven project in IntelliJ.
+
+Created the initial README.md outlining the project purpose, objectives, and planned architecture.
+
+Added recommended project structure (controllers, services, repositories, models, DTOs, mappers, config, exceptions).
+
+Documented the planned technology stack (Java, Maven, Spring Boot, H2/PostgreSQL, future UI and cloud storage).
+
+Established the project’s learning‑focused mission and collaborative development approach.
+
+
+
+>>In Progress
+Designing the initial domain model for recipes and ingredients.
+
+Planning CRUD operations for the first backend endpoints.
+
+Preparing for future support of image and video uploads.
